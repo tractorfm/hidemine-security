@@ -1,0 +1,2585 @@
+{
+  "about" : "Written by the iOS core (Core/Tests/HideMineCoreTests/FixtureTests.swift) for docs/android.md section 4. Hex is lowercase. Dates are seconds since 2001-01-01 00:00:00 UTC. Paths are relative to this folder. A key that is absent has no value. Copy Store before opening it as a vault: opening may write to it.",
+  "argon2id" : [
+    {
+      "associatedData" : "040404040404040404040404",
+      "name" : "RFC 9106 section 5.3 (Argon2id)",
+      "parameters" : {
+        "iterations" : 3,
+        "memoryKiB" : 32,
+        "parallelism" : 4
+      },
+      "password" : "0101010101010101010101010101010101010101010101010101010101010101",
+      "salt" : "02020202020202020202020202020202",
+      "secret" : "0303030303030303",
+      "tag" : "0d640df58d78766c08c037a34a8b53c9d01ef0452d75b65eb52520e96b01e659",
+      "tagLength" : 32,
+      "version" : 19
+    },
+    {
+      "associatedData" : "686964656d696e652f76312f7472616e73666572",
+      "name" : "v1 parameters, no secret, as for a transfer file",
+      "parameters" : {
+        "iterations" : 4,
+        "memoryKiB" : 131072,
+        "parallelism" : 4
+      },
+      "password" : "000106",
+      "salt" : "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+      "secret" : "",
+      "tag" : "ccbd616401eecd3b68f32064498f06ef67c972e35597c84cdc4ba6d79a27fe52",
+      "tagLength" : 32,
+      "version" : 19
+    }
+  ],
+  "blobs" : [
+    {
+      "chunks" : 1,
+      "cipherSize" : 32,
+      "key" : "25452bd0f35fb7ccbd79a252f12deab0011bfe0b9335053c33d7d9fc1ff0560a",
+      "path" : "blobs/0",
+      "plainSHA256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "plainSize" : 0,
+      "plaintext" : "byte i is i % 251",
+      "salt" : "7589b4d69d33467e4694c426b61f4bc3",
+      "subkey" : "e7606953e0455877086dcb52e71978588bad7b05c8944e4b86e869a172be0c65",
+      "writtenBy" : "BlobCipher.encrypt"
+    },
+    {
+      "chunks" : 1,
+      "cipherSize" : 33,
+      "key" : "809aab66d01fb6df904cc2008393f9cb80da19a9f77fd107909115c05693300b",
+      "path" : "blobs/1",
+      "plainSHA256" : "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "plainSize" : 1,
+      "plaintext" : "byte i is i % 251",
+      "salt" : "e9c190ce3a931ddf763364918e00eb5a",
+      "subkey" : "1ae78d67a36bbcae9e11825cb0ceba9741af2058db45672ab25e3c71a329d745",
+      "writtenBy" : "BlobCipher.encrypt"
+    },
+    {
+      "chunks" : 1,
+      "cipherSize" : 1048607,
+      "key" : "b62ff89024838e2ea9855d7879f0f6edde11c226aaf754b3b61c0be85ec6b628",
+      "path" : "blobs/1048575",
+      "plainSHA256" : "8b55c6a2d3444092a316985030e00c1e6f8608eaf912c896dee7c374d440ed11",
+      "plainSize" : 1048575,
+      "plaintext" : "byte i is i % 251",
+      "salt" : "a3349af123402a3c0bb1fd019f0e411c",
+      "subkey" : "11ed2e27525a4175cd1469742dba93eb7cc71c3c5777427caab1b193123d595f",
+      "writtenBy" : "BlobCipher.encrypt"
+    },
+    {
+      "chunks" : 1,
+      "cipherSize" : 1048608,
+      "key" : "d7efe75fda74a47a40236fb8d608e86d580dc256211f70f6902b9d54f3c75e7a",
+      "path" : "blobs/1048576",
+      "plainSHA256" : "631b84027d6b9e52b539c4e8373622d23032dfadc64d60af87339c9037e4f769",
+      "plainSize" : 1048576,
+      "plaintext" : "byte i is i % 251",
+      "salt" : "a7b6a4209e822b92f78b6afd2250d9cc",
+      "subkey" : "ae78ce6cd1cabd7df8458aedce41a121a7436fff23d58627bc7d38b6d78942e9",
+      "writtenBy" : "BlobCipher.encrypt"
+    },
+    {
+      "chunks" : 2,
+      "cipherSize" : 1048625,
+      "key" : "355c8233a34ea4bdadd9a3675d32f5f3a083aacdf041f45ae646d3f79595d166",
+      "path" : "blobs/1048577",
+      "plainSHA256" : "5769f52bc3eef28afa39c6fc68cadb7d0bd69812ae3a3d71452f519ec3c7aa56",
+      "plainSize" : 1048577,
+      "plaintext" : "byte i is i % 251",
+      "salt" : "cae10b5edd918723921d641826b87bae",
+      "subkey" : "726a603ef8016fbebbb1dc70a0c7829cb38d3407239bedc68d355a03add7f22e",
+      "writtenBy" : "BlobCipher.encrypt"
+    },
+    {
+      "chunks" : 3,
+      "cipherSize" : 3145792,
+      "key" : "4bdc7077a2a0b3210bd969532b35740bd1e17d84bcfede7db5a222991389e1fd",
+      "path" : "blobs/3145728",
+      "plainSHA256" : "a1feacf0d812ba4d0b0e463ed45bbd583cea1de55c54693116754b30b5794745",
+      "plainSize" : 3145728,
+      "plaintext" : "byte i is i % 251",
+      "salt" : "72586d724d0f66ed465cd621fe42c9ab",
+      "subkey" : "1dcedb0f3c815356e92129bdd5252d52345ea0b6e06363dfb16ec16637585f57",
+      "writtenBy" : "BlobCipher.encryptFile"
+    }
+  ],
+  "files" : [
+    {
+      "path" : "Store/13b1407e6c912d1231912270643b3803",
+      "sha256" : "4c4bfde52ca3aeecf7d93e44a42e3042ba281e6cb613d77d1cbc8c0509a7ad11",
+      "size" : 5802
+    },
+    {
+      "path" : "Store/396fe555ee2e0eab78183330d9c5e476",
+      "sha256" : "340d42b323f842f1d547bf610e5e997a300807a546c7ae561e1faaf4465870c7",
+      "size" : 11157
+    },
+    {
+      "path" : "Store/40629cbe4d9249dbfdf415963feaa8a1",
+      "sha256" : "73f9b064e6b65e162aea43605aa931c25d9f346b743083bc88cc64e27b845db8",
+      "size" : 198
+    },
+    {
+      "path" : "Store/4ff5b57fd7fdb99128a0f04213c5611f",
+      "sha256" : "d1e13453e9d5206331b3619c4df812a3995598de01b0fbdaffe5cf26b3b83788",
+      "size" : 32
+    },
+    {
+      "path" : "Store/574b88ebe46e9505cd11c944ba6d748e",
+      "sha256" : "685ef5ea8f64b7bbe06c7a8818da95c6774d8e9d03cfd53822bc4a49c4ecc3a1",
+      "size" : 9563
+    },
+    {
+      "path" : "Store/5c4971b1f4abf71db26b9f7f8d4f592c",
+      "sha256" : "309ec16ff2c293c1aeeb9bce61625be38da7a681b6fd3a92d682d1b02c5a940d",
+      "size" : 2897
+    },
+    {
+      "path" : "Store/63b6ff42f99e11a57e7eac308d05140b",
+      "sha256" : "3d1a9b1d9b857523a8326352c9c1635f76ee9863e5f628c9eb9c7da95cbae7b3",
+      "size" : 16591
+    },
+    {
+      "path" : "Store/6a24c74d2d491e2687ebd75d7cf68d05",
+      "sha256" : "d2e46b4e3c67ab7a3b18e684d6eefb449d25dd3b4dca408ee196a7fb2f53cc1b",
+      "size" : 1000032
+    },
+    {
+      "path" : "Store/79ccd6bf8fd40f85d9f64d86641d0560",
+      "sha256" : "6f4656022f9bd534f72328b3105679c11f09084390fb9325ace53904d8124702",
+      "size" : 13795
+    },
+    {
+      "path" : "Store/997b425199e741f3b1ef4cd4910e06fb",
+      "sha256" : "18179c0823d22a0bb8d0509bf50b48d30907929b531aec93de7be1ba94e3c66e",
+      "size" : 6353
+    },
+    {
+      "path" : "Store/b65d960cf6b44e768ef6acc498dd0726",
+      "sha256" : "67b3b696bb3d0dfc182e8f6ca026f72cb5a5a271c4f6593ec0708a9b7b8b6fb4",
+      "size" : 5731
+    },
+    {
+      "path" : "Store/c26a635c8ffe002c49f7d63673f4abef",
+      "sha256" : "9376ded683845d32b3541c18cc16f7e95c496bff69a9954049bae2044be6aad6",
+      "size" : 3869
+    },
+    {
+      "path" : "Store/dd48531177a85ccb9715509a74a8d428",
+      "sha256" : "9b49d61bdabc9ff694bf6ca67cd78c62b38f66f8974711c19e25c30e27e95555",
+      "size" : 14470
+    },
+    {
+      "path" : "blobs/0",
+      "sha256" : "a73aa7ea5cc10f967391e7febb76c29ab465785cb245fd024a79234fe0dc8b21",
+      "size" : 32
+    },
+    {
+      "path" : "blobs/1",
+      "sha256" : "a3b3fd59c995b70380a75576190ffe7de5d72701fcfe87c82b784087165712fd",
+      "size" : 33
+    },
+    {
+      "path" : "blobs/1048575",
+      "sha256" : "e94c387235f71cbad95a4213c732d5a53460c967fada062b7a90df62ed43f3a2",
+      "size" : 1048607
+    },
+    {
+      "path" : "blobs/1048576",
+      "sha256" : "2655f8d58decef4868915ea003e0bc39cfa88a92c52955552455b2cca28adf42",
+      "size" : 1048608
+    },
+    {
+      "path" : "blobs/1048577",
+      "sha256" : "694b5a19d3bb8de3e537b99fabe5cfa584fa31ac5aba77b0f8c021bb0b61931f",
+      "size" : 1048625
+    },
+    {
+      "path" : "blobs/3145728",
+      "sha256" : "8662274525b3c2d6d891644d603ff5b62c62fc1576109fd302f953f8df5b3b92",
+      "size" : 3145792
+    },
+    {
+      "path" : "inbox/06df8dd34f3eca7cd58f52df7c990d92.item",
+      "sha256" : "2939fea11736262f0bb72de3c3988c5dc0b48f16819d8ca76af02788a1342967",
+      "size" : 7439
+    },
+    {
+      "path" : "inbox/06df8dd34f3eca7cd58f52df7c990d92.meta",
+      "sha256" : "4476ae45cf709cb4bc510ad3c284448e38c9c4e8c54387bd05d2164e3fe3a2b2",
+      "size" : 117
+    },
+    {
+      "path" : "inbox/e182df70c1bc6d5bac7b5282b529c775.item",
+      "sha256" : "614ed883986893903b475fee7f95bd9ab7ab9132a8df523975ae3e328eb747ce",
+      "size" : 86
+    },
+    {
+      "path" : "inbox/e182df70c1bc6d5bac7b5282b529c775.meta",
+      "sha256" : "e23f0ed585d2c9c3c5afbcc44faec1786ce8c79440c5a13ecc96e5af57d8a272",
+      "size" : 215
+    },
+    {
+      "path" : "inbox/public.key",
+      "sha256" : "513ea0250dd75c6e8ffc608632b5ad72dd43aedc65631ce8c491a99697e9c404",
+      "size" : 32
+    },
+    {
+      "path" : "transfer.hidemine",
+      "sha256" : "48e0af1eb802d372f916e432c9c9ca752c95491e719dae360630bed207894e93",
+      "size" : 1090364
+    }
+  ],
+  "format" : 1,
+  "keyDerivation" : {
+    "argon2Salt" : "3ca1c87b19814504dd6bfa5a5ab64c80",
+    "associatedData" : "hidemine/v1/master",
+    "cases" : [
+      {
+        "changeLinkKey" : "aaf7b4105dea9ec02b48638d6b6b3093a96b915452c7b010f17b90ded1092ba2",
+        "changeLinkLocator" : "abf1a68c234b254d3ba82547b01790ee",
+        "indexKey" : "49771e70e6287e9f8a10f297bc9ffd8063e203d4e7b6bf5459bba1e1ace21e0b",
+        "keyMaterial" : "000106",
+        "locator" : "ae8d78537d7313f946ea22abe0445c45",
+        "masterKey" : "e14ba51a4b19a2722ce094174c0c8706d6584c624a6270d7efe0f87471dcf49c",
+        "pattern" : [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "changeLinkKey" : "bcf4bda5e19096a1578709b853494c5fd36dad674083416adde4bfed37329a70",
+        "changeLinkLocator" : "9c909dc5ddfa5a79d139f4fd896f5f63",
+        "indexKey" : "61db08caf79a7d4c485559b8ee0f54d26a4c086ee7e6a93f8b25cc13a9c9dc13",
+        "keyMaterial" : "00060c0d",
+        "locator" : "e60b1e277ea54cad20796b4d61f064e4",
+        "masterKey" : "bf4471063044a1721bf8c8dd6966e2bcdd7c17647f75f5a37cdae8984f35a4fd",
+        "pattern" : [
+          0,
+          6,
+          12,
+          13
+        ]
+      },
+      {
+        "changeLinkKey" : "7f4a27e5a9b9204036b135d3d58b5f37686f750d6403fd58beb85678a98f1be6",
+        "changeLinkLocator" : "f89e002b819a72247ac5e7192dd8bbae",
+        "indexKey" : "e4beea893d34612cffc97d8dec07fe90a703580879cb15099f7268823cc6cd10",
+        "keyMaterial" : "060c080e12",
+        "locator" : "5c4971b1f4abf71db26b9f7f8d4f592c",
+        "masterKey" : "ab3866600c1806f8cefe62c2205ecd76cce9b9adeb86e533e2bb9cc1555d4744",
+        "pattern" : [
+          6,
+          12,
+          8,
+          14,
+          18
+        ]
+      },
+      {
+        "changeLinkKey" : "7201de8f040d11132cce81613b7b1fb9f43089d27560ad4b6aee15947e2428e3",
+        "changeLinkLocator" : "153911df3df52cbec10e2f6fbd2e9ffd",
+        "indexKey" : "7887aa188f8bd0b71693d9d0caed6331cce54f0ba76a881b6bffcd865da13790",
+        "keyMaterial" : "0714030e0b170910",
+        "locator" : "8b2c3efe584217e0f5eafe9725ef776a",
+        "masterKey" : "8ad1ccf228d113ca0d0d5535aa3e14cc65187064a844325219694363c3e9cdfa",
+        "pattern" : [
+          7,
+          20,
+          3,
+          14,
+          11,
+          23,
+          9,
+          16
+        ]
+      },
+      {
+        "changeLinkKey" : "32759d7f74097999b960230cb63e77b0ac5dffbab44fc3c03ccde71939b8d956",
+        "changeLinkLocator" : "a177521e39e3f39e14366dd843de1011",
+        "indexKey" : "638bf5b41a39b73d55686186e554ae689978a1a501a3ecd48cac45aed1a409d8",
+        "keyMaterial" : "000102030409080706050a0b0c0d0e131211100f1415161718",
+        "locator" : "ec6d4298fbea29768828d125970c88bd",
+        "masterKey" : "0f6de252c0e551b31d21395ff6622b172c0482bbfad15dc041500c79227c134b",
+        "pattern" : [
+          0,
+          1,
+          2,
+          3,
+          4,
+          9,
+          8,
+          7,
+          6,
+          5,
+          10,
+          11,
+          12,
+          13,
+          14,
+          19,
+          18,
+          17,
+          16,
+          15,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "changeLinkKey" : "5117d714ce8f4758d0cbabc507156b9d528a2882f4adc41b26a382fa9438e517",
+        "changeLinkLocator" : "2298d960e1b5989d1a7a7a250354ae95",
+        "indexKey" : "c04bbe46e377832c1fed0224c82380f5b0598cfe3c6d40e881fb42c4f09ee16f",
+        "keyMaterial" : "0007040d02050c01080b00010a070e03060d100500060f0c030105030405061108130c09020b1207",
+        "locator" : "a98beafabd554191db2c1de227ade22a",
+        "masterKey" : "ea974bdbb272770bd7ff1cf9369c2f2a086229789008d07221d6314b0ea7d3bf",
+        "pattern" : [
+          0,
+          7,
+          4,
+          13,
+          2,
+          5,
+          12,
+          1,
+          8,
+          11,
+          0,
+          1,
+          10,
+          7,
+          14,
+          3,
+          6,
+          13,
+          16,
+          5,
+          0,
+          6,
+          15,
+          12,
+          3,
+          1,
+          5,
+          3,
+          4,
+          5,
+          6,
+          17,
+          8,
+          19,
+          12,
+          9,
+          2,
+          11,
+          18,
+          7
+        ]
+      }
+    ],
+    "installSecret" : "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "parameters" : {
+      "iterations" : 4,
+      "memoryKiB" : 131072,
+      "parallelism" : 4
+    }
+  },
+  "markdown" : [
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+
+          ],
+          "text" : ""
+        }
+      ],
+      "input" : "",
+      "reparsedEqual" : true,
+      "serialized" : "\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Just a line of text"
+            }
+          ],
+          "text" : "Just a line of text"
+        }
+      ],
+      "input" : "Just a line of text",
+      "reparsedEqual" : true,
+      "serialized" : "Just a line of text\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "heading",
+          "level" : 1,
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "One"
+            }
+          ],
+          "text" : "One"
+        },
+        {
+          "kind" : "heading",
+          "level" : 2,
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Two"
+            }
+          ],
+          "text" : "Two"
+        },
+        {
+          "kind" : "heading",
+          "level" : 3,
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Three"
+            }
+          ],
+          "text" : "Three"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "#### Four is a paragraph"
+            }
+          ],
+          "text" : "#### Four is a paragraph"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "#NoSpace"
+            }
+          ],
+          "text" : "#NoSpace"
+        }
+      ],
+      "input" : "# One\n## Two\n### Three\n#### Four is a paragraph\n#NoSpace",
+      "reparsedEqual" : true,
+      "serialized" : "# One\n## Two\n### Three\n#### Four is a paragraph\n#NoSpace\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "bullet",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "dash"
+            }
+          ],
+          "text" : "dash"
+        },
+        {
+          "kind" : "bullet",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "star"
+            }
+          ],
+          "text" : "star"
+        },
+        {
+          "kind" : "bullet",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "plus"
+            }
+          ],
+          "text" : "plus"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "-no space"
+            }
+          ],
+          "text" : "-no space"
+        }
+      ],
+      "input" : "- dash\n* star\n+ plus\n-no space",
+      "reparsedEqual" : true,
+      "serialized" : "- dash\n- star\n- plus\n-no space\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "numbered",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "one"
+            }
+          ],
+          "text" : "one"
+        },
+        {
+          "kind" : "numbered",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "two"
+            }
+          ],
+          "text" : "two"
+        },
+        {
+          "kind" : "numbered",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "ten"
+            }
+          ],
+          "text" : "ten"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "1234567890. ten digits"
+            }
+          ],
+          "text" : "1234567890. ten digits"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "3.no space"
+            }
+          ],
+          "text" : "3.no space"
+        }
+      ],
+      "input" : "1. one\n2) two\n10. ten\n1234567890. ten digits\n3.no space",
+      "reparsedEqual" : true,
+      "serialized" : "1. one\n2. two\n3. ten\n1234567890\\. ten digits\n3.no space\n"
+    },
+    {
+      "blocks" : [
+        {
+          "done" : false,
+          "kind" : "task",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "open"
+            }
+          ],
+          "text" : "open"
+        },
+        {
+          "done" : true,
+          "kind" : "task",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "done"
+            }
+          ],
+          "text" : "done"
+        },
+        {
+          "done" : true,
+          "kind" : "task",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Done"
+            }
+          ],
+          "text" : "Done"
+        },
+        {
+          "done" : false,
+          "kind" : "task",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "star open"
+            }
+          ],
+          "text" : "star open"
+        },
+        {
+          "done" : true,
+          "kind" : "task",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "star done"
+            }
+          ],
+          "text" : "star done"
+        },
+        {
+          "kind" : "bullet",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "[ ] plus is a bullet"
+            }
+          ],
+          "text" : "[ ] plus is a bullet"
+        }
+      ],
+      "input" : "- [ ] open\n- [x] done\n- [X] Done\n* [ ] star open\n* [x] star done\n+ [ ] plus is a bullet",
+      "reparsedEqual" : false,
+      "serialized" : "- [ ] open\n- [x] done\n- [x] Done\n- [ ] star open\n- [x] star done\n- [ ] plus is a bullet\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "quote",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "quoted"
+            }
+          ],
+          "text" : "quoted"
+        },
+        {
+          "kind" : "quote",
+          "runs" : [
+
+          ],
+          "text" : ""
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : ">no space"
+            }
+          ],
+          "text" : ">no space"
+        }
+      ],
+      "input" : "> quoted\n>\n>no space",
+      "reparsedEqual" : true,
+      "serialized" : "> quoted\n> \n>no space\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "code",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "let x = 1\n  indented\n\n# not a heading"
+            }
+          ],
+          "text" : "let x = 1\n  indented\n\n# not a heading"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "after"
+            }
+          ],
+          "text" : "after"
+        }
+      ],
+      "input" : "```\nlet x = 1\n  indented\n\n# not a heading\n```\nafter",
+      "reparsedEqual" : true,
+      "serialized" : "```\nlet x = 1\n  indented\n\n# not a heading\n```\nafter\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "code",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "unclosed"
+            }
+          ],
+          "text" : "unclosed"
+        }
+      ],
+      "input" : "```swift\nunclosed",
+      "reparsedEqual" : true,
+      "serialized" : "```\nunclosed\n```\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "bold"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " "
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : true,
+              "strike" : false,
+              "text" : "italic"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " "
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : true,
+              "strike" : false,
+              "text" : "under"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " "
+            },
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "strong"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " "
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : true,
+              "text" : "strike"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " "
+            },
+            {
+              "bold" : false,
+              "code" : true,
+              "italic" : false,
+              "strike" : false,
+              "text" : "code"
+            }
+          ],
+          "text" : "bold italic under strong strike code"
+        }
+      ],
+      "input" : "**bold** *italic* _under_ __strong__ ~~strike~~ `code`",
+      "reparsedEqual" : true,
+      "serialized" : "**bold** *italic* *under* **strong** ~~strike~~ `code`\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : true,
+              "strike" : false,
+              "text" : "both"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " and "
+            },
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "bold "
+            },
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : true,
+              "strike" : false,
+              "text" : "nested"
+            },
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " italic"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " and *a "
+            },
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "b"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " c*"
+            }
+          ],
+          "text" : "both and bold nested italic and *a b c*"
+        }
+      ],
+      "input" : "***both*** and **bold *nested* italic** and *a **b** c*",
+      "reparsedEqual" : false,
+      "serialized" : "***both*** and **bold** ***nested*** **italic** and \\*a **b** c\\*\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "2 * 3 = 6, snake_case_name, a ** b, ~~ not ~~, **open"
+            }
+          ],
+          "text" : "2 * 3 = 6, snake_case_name, a ** b, ~~ not ~~, **open"
+        }
+      ],
+      "input" : "2 * 3 = 6, snake_case_name, a ** b, ~~ not ~~, **open",
+      "reparsedEqual" : true,
+      "serialized" : "2 \\* 3 = 6, snake\\_case\\_name, a \\*\\* b, \\~\\~ not \\~\\~, \\*\\*open\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "*not italic* # hash \\ backslash _ under ` tick"
+            }
+          ],
+          "text" : "*not italic* # hash \\ backslash _ under ` tick"
+        }
+      ],
+      "input" : "\\*not italic\\* \\# hash \\\\ backslash \\_ under \\` tick",
+      "reparsedEqual" : true,
+      "serialized" : "\\*not italic\\* # hash \\\\ backslash \\_ under \\` tick\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "# Not a heading"
+            }
+          ],
+          "text" : "# Not a heading"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "- not a bullet"
+            }
+          ],
+          "text" : "- not a bullet"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "1. not a list"
+            }
+          ],
+          "text" : "1. not a list"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "> not a quote"
+            }
+          ],
+          "text" : "> not a quote"
+        }
+      ],
+      "input" : "\\# Not a heading\n\\- not a bullet\n1\\. not a list\n\\> not a quote",
+      "reparsedEqual" : true,
+      "serialized" : "\\# Not a heading\n\\- not a bullet\n1\\. not a list\n\\> not a quote\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "embed",
+          "path" : "Trips/My Photo (1).jpg",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Sunset"
+            }
+          ],
+          "text" : "Sunset"
+        },
+        {
+          "kind" : "embed",
+          "path" : "../clip.mov",
+          "runs" : [
+
+          ],
+          "text" : ""
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "![web](https://example.com/a.png)"
+            }
+          ],
+          "text" : "![web](https://example.com/a.png)"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "See ![inline](x.jpg) here"
+            }
+          ],
+          "text" : "See ![inline](x.jpg) here"
+        }
+      ],
+      "input" : "![Sunset](Trips/My%20Photo%20%281%29.jpg)\n![](../clip.mov)\n![web](https://example.com/a.png)\nSee ![inline](x.jpg) here",
+      "reparsedEqual" : true,
+      "serialized" : "![Sunset](Trips/My%20Photo%20%281%29.jpg)\n![](../clip.mov)\n\\![web](https://example.com/a.png)\nSee ![inline](x.jpg) here\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Windows"
+            }
+          ],
+          "text" : "Windows"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "line endings"
+            }
+          ],
+          "text" : "line endings"
+        }
+      ],
+      "input" : "Windows\r\nline endings\r\n",
+      "reparsedEqual" : true,
+      "serialized" : "Windows\nline endings\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Ends with a newline"
+            }
+          ],
+          "text" : "Ends with a newline"
+        }
+      ],
+      "input" : "Ends with a newline\n",
+      "reparsedEqual" : true,
+      "serialized" : "Ends with a newline\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Привет, "
+            },
+            {
+              "bold" : true,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "мир"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "! 日本語の"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : true,
+              "strike" : false,
+              "text" : "テキスト"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " 🎉 "
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : true,
+              "text" : "эмодзи 😀"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " "
+            },
+            {
+              "bold" : false,
+              "code" : true,
+              "italic" : false,
+              "strike" : false,
+              "text" : "код"
+            }
+          ],
+          "text" : "Привет, мир! 日本語のテキスト 🎉 эмодзи 😀 код"
+        }
+      ],
+      "input" : "Привет, **мир**! 日本語の*テキスト* 🎉 ~~эмодзи 😀~~ `код`",
+      "reparsedEqual" : true,
+      "serialized" : "Привет, **мир**! 日本語の*テキスト* 🎉 ~~эмодзи 😀~~ `код`\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "Ticks: "
+            },
+            {
+              "bold" : false,
+              "code" : true,
+              "italic" : false,
+              "strike" : false,
+              "text" : "a"
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : " and `"
+            },
+            {
+              "bold" : false,
+              "code" : true,
+              "italic" : false,
+              "strike" : false,
+              "text" : " and "
+            },
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "unclosed"
+            }
+          ],
+          "text" : "Ticks: a and ` and unclosed"
+        }
+      ],
+      "input" : "Ticks: `a` and `` and `unclosed",
+      "reparsedEqual" : true,
+      "serialized" : "Ticks: `a` and \\`` and `unclosed\n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "  leading spaces"
+            }
+          ],
+          "text" : "  leading spaces"
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+
+          ],
+          "text" : ""
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+
+          ],
+          "text" : ""
+        },
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "trailing spaces  "
+            }
+          ],
+          "text" : "trailing spaces  "
+        }
+      ],
+      "input" : "  leading spaces\n\n\ntrailing spaces  ",
+      "reparsedEqual" : true,
+      "serialized" : "  leading spaces\n\n\ntrailing spaces  \n"
+    },
+    {
+      "blocks" : [
+        {
+          "kind" : "paragraph",
+          "runs" : [
+            {
+              "bold" : false,
+              "code" : false,
+              "italic" : false,
+              "strike" : false,
+              "text" : "** spaced bold ** and * spaced italic *"
+            }
+          ],
+          "text" : "** spaced bold ** and * spaced italic *"
+        }
+      ],
+      "input" : "** spaced bold ** and * spaced italic *",
+      "reparsedEqual" : true,
+      "serialized" : "\\*\\* spaced bold \\*\\* and \\* spaced italic \\*\n"
+    }
+  ],
+  "regenerate" : "cd Core && HM_WRITE_FIXTURES=1 swift test --filter FixtureTests",
+  "sealedInbox" : {
+    "items" : [
+      {
+        "ephemeralPublicKey" : "276967b17c4c98506f37f3646996f8fc4faba473c0e0928273b1c4e295eedf5f",
+        "id" : "06df8dd34f3eca7cd58f52df7c990d92",
+        "key" : "f536bfc58284a3989f52ca1e23c7a10b06996eeb720174ab558fad65f1b08167",
+        "metadataJSON" : "{\"name\":\"IMG_0002.JPG\",\"receivedAt\":818212825.558751}",
+        "name" : "IMG_0002.JPG",
+        "plainSHA256" : "6d2e6e24e507b8cebbb613bc1756d987181a09b7d99ba3794d95ccf3a7d7e24a",
+        "plainSize" : 7407,
+        "receivedAt" : 818212825.558751
+      },
+      {
+        "ephemeralPublicKey" : "fda88bda7548bec454df423770cb2ef4c521815a297edded6ba7b9c1da57ef6c",
+        "folder" : "271e17bdf66415414353bbda02818ae2",
+        "id" : "e182df70c1bc6d5bac7b5282b529c775",
+        "key" : "280aa7e1d4858205f3fcbd073367ff67d342612d6cf189e77ab124bd3a6538e0",
+        "metadataJSON" : "{\"folder\":\"271e17bdf66415414353bbda02818ae2\",\"name\":\"Заметка 📬.txt\",\"receivedAt\":818212825.556773,\"vault\":\"0888beb98a89097d92b947cb3025f779\"}",
+        "name" : "Заметка 📬.txt",
+        "plainSHA256" : "2fe4a9ea630b24bacfca527ed4e8d8d6013265cee3cb449b97d4246b2f8fb283",
+        "plainSize" : 54,
+        "receivedAt" : 818212825.556773,
+        "vault" : "0888beb98a89097d92b947cb3025f779"
+      }
+    ],
+    "path" : "inbox",
+    "recipientPrivateKey" : "66db33a0b0ca73886d44d60896eb6ba43dd50abc1f873055c55d281d8cc1ad89",
+    "recipientPublicKey" : "3eb60e328928a520303bad791ff5c638f1f75704acb50eed38c9bdd733873c1a"
+  },
+  "store" : {
+    "blobs" : [
+      "13b1407e6c912d1231912270643b3803",
+      "396fe555ee2e0eab78183330d9c5e476",
+      "40629cbe4d9249dbfdf415963feaa8a1",
+      "4ff5b57fd7fdb99128a0f04213c5611f",
+      "574b88ebe46e9505cd11c944ba6d748e",
+      "5c4971b1f4abf71db26b9f7f8d4f592c",
+      "63b6ff42f99e11a57e7eac308d05140b",
+      "6a24c74d2d491e2687ebd75d7cf68d05",
+      "79ccd6bf8fd40f85d9f64d86641d0560",
+      "997b425199e741f3b1ef4cd4910e06fb",
+      "b65d960cf6b44e768ef6acc498dd0726",
+      "c26a635c8ffe002c49f7d63673f4abef",
+      "dd48531177a85ccb9715509a74a8d428"
+    ],
+    "entries" : [
+      {
+        "addedAt" : 818212824.376938,
+        "category" : "folder",
+        "comment" : "folder at the top level",
+        "createdAt" : 818212824.376938,
+        "hasThumbnail" : false,
+        "id" : "4f78b93c0bf00774df30ac54041d19ef",
+        "isFolder" : true,
+        "modifiedAt" : 818212824.376938,
+        "name" : "Documents",
+        "path" : "Documents",
+        "plistKeys" : [
+          "addedAt",
+          "createdAt",
+          "id",
+          "isFolder",
+          "modifiedAt",
+          "name",
+          "size"
+        ],
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.377492,
+        "category" : "folder",
+        "comment" : "folder in a folder",
+        "createdAt" : 818212824.377492,
+        "hasThumbnail" : false,
+        "id" : "cc297773ad76b69a90c01112a81704c8",
+        "isFolder" : true,
+        "modifiedAt" : 818212824.377492,
+        "name" : "Scans",
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef",
+        "path" : "Documents/Scans",
+        "plistKeys" : [
+          "addedAt",
+          "createdAt",
+          "id",
+          "isFolder",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "size"
+        ],
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.377917,
+        "category" : "folder",
+        "comment" : "folder three levels down",
+        "createdAt" : 818212824.377917,
+        "hasThumbnail" : false,
+        "id" : "b8f0cc17cb1b997752b6637f2ae91354",
+        "isFolder" : true,
+        "modifiedAt" : 818212824.377917,
+        "name" : "2024",
+        "parentID" : "cc297773ad76b69a90c01112a81704c8",
+        "path" : "Documents/Scans/2024",
+        "plistKeys" : [
+          "addedAt",
+          "createdAt",
+          "id",
+          "isFolder",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "size"
+        ],
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.958391,
+        "blobID" : "c26a635c8ffe002c49f7d63673f4abef",
+        "category" : "pdf",
+        "comment" : "PDF, one US Letter page, added as scan.pdf and renamed: the same id; thumbnail and page size made by Thumbnailer",
+        "createdAt" : 722163600,
+        "hasThumbnail" : true,
+        "id" : "fe9b49021ef912c59f6039001a935393",
+        "isFolder" : false,
+        "key" : "945c50b3744f0165918c384ac410b8c83cf5a12d1fd9b8401b976c79c88cb5a5",
+        "modifiedAt" : 722163600,
+        "name" : "Паспорт 🛂.pdf",
+        "parentID" : "b8f0cc17cb1b997752b6637f2ae91354",
+        "path" : "Documents/Scans/2024/Паспорт 🛂.pdf",
+        "pixelHeight" : 792,
+        "pixelWidth" : 612,
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "pixelHeight",
+          "pixelWidth",
+          "size",
+          "thumbBlobID",
+          "thumbKey"
+        ],
+        "sha256" : "848ea91f5b8a2cdf0ce79657db2e5bf8bac20e5e59fae3eb797156ffa4e1b11e",
+        "size" : 3837,
+        "thumbBlobID" : "574b88ebe46e9505cd11c944ba6d748e",
+        "thumbKey" : "885695363aadeb378a4588c836d70f51e61db711d2a54ec7b76b77ca364d2242",
+        "thumbPixelHeight" : 360,
+        "thumbPixelWidth" : 278,
+        "thumbSHA256" : "8452f03b3f596d810ae36c84b3e1b0c787af605b2b0fe6c0345ed6f044bbe32d",
+        "thumbSize" : 9531
+      },
+      {
+        "addedAt" : 818212825.129908,
+        "blobID" : "6a24c74d2d491e2687ebd75d7cf68d05",
+        "category" : "other",
+        "comment" : "1,000,000 bytes (byte i is i % 251), no thumbnail: makes the transfer file longer than one chunk",
+        "createdAt" : 725760000,
+        "hasThumbnail" : false,
+        "id" : "0ca476abffdb14a00ed0c01bc3a0536e",
+        "isFolder" : false,
+        "key" : "0d58546f7ca90e741f53955578f3a4706cdcaeabbb11c2bc5e941ffc3ab08a8b",
+        "modifiedAt" : 725760000,
+        "name" : "data.bin",
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef",
+        "path" : "Documents/data.bin",
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "size"
+        ],
+        "sha256" : "2c030d49ec131bfbbb446ad21e7a2f12cdb4f2f4f3fda3ac709dd2e68a4646c7",
+        "size" : 1000000
+      },
+      {
+        "addedAt" : 818212824.9625,
+        "blobID" : "4ff5b57fd7fdb99128a0f04213c5611f",
+        "category" : "note",
+        "comment" : "empty file, no thumbnail",
+        "createdAt" : 818212824.962206,
+        "hasThumbnail" : false,
+        "id" : "94a05c69bb9abe09d1eac114371cfd56",
+        "isFolder" : false,
+        "key" : "f729b708d18d6ce4e3f902e2409d64e9a22f25afe73f5e14456d2957b17aa022",
+        "modifiedAt" : 818212824.962206,
+        "name" : "empty.txt",
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef",
+        "path" : "Documents/empty.txt",
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "size"
+        ],
+        "sha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.378348,
+        "category" : "folder",
+        "comment" : "folder made as \"Old folder\", then renamed: the same id",
+        "createdAt" : 818212824.378348,
+        "hasThumbnail" : false,
+        "id" : "c0c5f8b01fed0ef11256a0345de5f9f6",
+        "isFolder" : true,
+        "modifiedAt" : 818212824.378348,
+        "name" : "Архив (old)",
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef",
+        "path" : "Documents/Архив (old)",
+        "plistKeys" : [
+          "addedAt",
+          "createdAt",
+          "id",
+          "isFolder",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "size"
+        ],
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.961271,
+        "blobID" : "40629cbe4d9249dbfdf415963feaa8a1",
+        "category" : "note",
+        "comment" : "note (Markdown) at the top level; its thumbnail is a generated JPEG passed as ImportMetadata.thumbnail",
+        "createdAt" : 725857445.125,
+        "hasThumbnail" : true,
+        "id" : "e39e533e94a5aab78e9181ec95c9b822",
+        "isFolder" : false,
+        "key" : "f305bf7e6784ec7f61894d67b53a27e0c52fa623403613d2ede6984825cd872e",
+        "modifiedAt" : 818212824.96051,
+        "name" : "Заметки 日本語 📝.md",
+        "path" : "Заметки 日本語 📝.md",
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "size",
+          "thumbBlobID",
+          "thumbKey"
+        ],
+        "sha256" : "71ed250e46301558e4e92cc2e15641ca330f10582bf1491af006c9ba17467e11",
+        "size" : 166,
+        "thumbBlobID" : "396fe555ee2e0eab78183330d9c5e476",
+        "thumbKey" : "1557298a859bbb2f14ff46c381e8db2bff0ddb1d1e76d3c62ddec6ed36d1ded9",
+        "thumbPixelHeight" : 360,
+        "thumbPixelWidth" : 270,
+        "thumbSHA256" : "11f1d94639363264560ce1b3b2a78377ddd9da0c138141c93afa0a52fda0c0a2",
+        "thumbSize" : 11125
+      },
+      {
+        "addedAt" : 818212824.379265,
+        "category" : "folder",
+        "comment" : "folder with a Cyrillic name",
+        "createdAt" : 818212824.379265,
+        "hasThumbnail" : false,
+        "id" : "271e17bdf66415414353bbda02818ae2",
+        "isFolder" : true,
+        "modifiedAt" : 818212824.379265,
+        "name" : "Фото",
+        "path" : "Фото",
+        "plistKeys" : [
+          "addedAt",
+          "createdAt",
+          "id",
+          "isFolder",
+          "modifiedAt",
+          "name",
+          "size"
+        ],
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.427556,
+        "blobID" : "dd48531177a85ccb9715509a74a8d428",
+        "category" : "image",
+        "comment" : "photo, JPEG 480×640, added as IMG_0001.jpg to the same folder: the vault named it IMG_0001 2.jpg",
+        "createdAt" : 736260000,
+        "hasThumbnail" : true,
+        "id" : "56b1faf66a74bda26bf7469bc43d7bd1",
+        "isFolder" : false,
+        "key" : "19b026c390d25e8b20499c4c2153d27a6b835ea7c8b25bc853cf61cbaecb3c36",
+        "modifiedAt" : 736260000,
+        "name" : "IMG_0001 2.jpg",
+        "parentID" : "271e17bdf66415414353bbda02818ae2",
+        "path" : "Фото/IMG_0001 2.jpg",
+        "pixelHeight" : 640,
+        "pixelWidth" : 480,
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "pixelHeight",
+          "pixelWidth",
+          "size",
+          "thumbBlobID",
+          "thumbKey"
+        ],
+        "sha256" : "32eed117b9ac5ff3dd3c89f4fdcfc8e93319c8f94c9f3e5b60250b087ec8b3bb",
+        "size" : 14438,
+        "thumbBlobID" : "b65d960cf6b44e768ef6acc498dd0726",
+        "thumbKey" : "b80ad16b939a29d16e209fb4ae3ef95d970632369c46a52fcfd62bc1df69df20",
+        "thumbPixelHeight" : 360,
+        "thumbPixelWidth" : 270,
+        "thumbSHA256" : "9e679d9efd542a6c0296b0f0e698902a1c47aa639c94b76f87e50c1d05a8fd84",
+        "thumbSize" : 5699
+      },
+      {
+        "addedAt" : 818212824.419701,
+        "blobID" : "79ccd6bf8fd40f85d9f64d86641d0560",
+        "category" : "image",
+        "comment" : "photo, JPEG 640×480; thumbnail and pixel size made by Thumbnailer",
+        "createdAt" : 736259696.25,
+        "hasThumbnail" : true,
+        "id" : "4aae252bc897f5920d55090ff1e42a66",
+        "isFolder" : false,
+        "key" : "84f84dceeff111ab61e69e30a2fc2732f754011c36288b97c2c6e34cc6867e9f",
+        "modifiedAt" : 736259700,
+        "name" : "IMG_0001.jpg",
+        "parentID" : "271e17bdf66415414353bbda02818ae2",
+        "path" : "Фото/IMG_0001.jpg",
+        "pixelHeight" : 480,
+        "pixelWidth" : 640,
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "pixelHeight",
+          "pixelWidth",
+          "size",
+          "thumbBlobID",
+          "thumbKey"
+        ],
+        "sha256" : "553f19f4696abe241faa648ba77f6d9f7d6517bf5a14db9708d0fff95c909722",
+        "size" : 13763,
+        "thumbBlobID" : "997b425199e741f3b1ef4cd4910e06fb",
+        "thumbKey" : "f6898d99770f29a445da5a816cba3d86bd70bdad855f4478b5d68aa283082374",
+        "thumbPixelHeight" : 270,
+        "thumbPixelWidth" : 360,
+        "thumbSHA256" : "d8db08eb91869d84b6559c9fbad9fc0b68e376f0d8d9d41ecafb6fa7d4a61e42",
+        "thumbSize" : 6321
+      },
+      {
+        "addedAt" : 818212824.379714,
+        "category" : "folder",
+        "comment" : "folder whose name starts with an emoji",
+        "createdAt" : 818212824.379714,
+        "hasThumbnail" : false,
+        "id" : "8cfbcc4ddbcfccc90d020d96d4b2ee4a",
+        "isFolder" : true,
+        "modifiedAt" : 818212824.379714,
+        "name" : "🎉 Party",
+        "parentID" : "271e17bdf66415414353bbda02818ae2",
+        "path" : "Фото/🎉 Party",
+        "plistKeys" : [
+          "addedAt",
+          "createdAt",
+          "id",
+          "isFolder",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "size"
+        ],
+        "size" : 0
+      },
+      {
+        "addedAt" : 818212824.948056,
+        "blobID" : "63b6ff42f99e11a57e7eac308d05140b",
+        "category" : "video",
+        "comment" : "video, H.264 320×240, 15 frames at 10 per second, made with AVAssetWriter; thumbnail, pixel size and duration made by Thumbnailer",
+        "createdAt" : 740169000.5,
+        "duration" : 1.5,
+        "hasThumbnail" : true,
+        "id" : "503bfaad1dd8b411d5223f9960e272f5",
+        "isFolder" : false,
+        "key" : "647f93db72010dfacfde6948b6548e75f034588fd476d9d64fbaa8e6d4677596",
+        "modifiedAt" : 740169060,
+        "name" : "День рождения 🎂.mov",
+        "parentID" : "8cfbcc4ddbcfccc90d020d96d4b2ee4a",
+        "path" : "Фото/🎉 Party/День рождения 🎂.mov",
+        "pixelHeight" : 240,
+        "pixelWidth" : 320,
+        "plistKeys" : [
+          "addedAt",
+          "blobID",
+          "createdAt",
+          "duration",
+          "id",
+          "isFolder",
+          "key",
+          "modifiedAt",
+          "name",
+          "parentID",
+          "pixelHeight",
+          "pixelWidth",
+          "size",
+          "thumbBlobID",
+          "thumbKey"
+        ],
+        "sha256" : "09971e7d419caffdcb78037f6df027208ae41276743fd3eef9e887fa5703bf19",
+        "size" : 16559,
+        "thumbBlobID" : "13b1407e6c912d1231912270643b3803",
+        "thumbKey" : "6d7881daca4ed31676b2cef30a6f3921c8e8f371fe006dd5b6c37b74dac6ce45",
+        "thumbPixelHeight" : 240,
+        "thumbPixelWidth" : 320,
+        "thumbSHA256" : "7543f134a8293eb4ebc5ea3c2e74b2f36f852cf7a61817ce9fe219ea09434ac0",
+        "thumbSize" : 5770
+      }
+    ],
+    "index" : {
+      "createdAt" : 818212824.374139,
+      "formerIdentities" : [
+
+      ],
+      "identity" : "0888beb98a89097d92b947cb3025f779",
+      "kind" : "primary",
+      "name" : "Путешествия ✈️ Travel",
+      "plistKeys" : [
+        "createdAt",
+        "entries",
+        "formerIdentities",
+        "identity",
+        "kind",
+        "name",
+        "preferences",
+        "pressureVaultConfigured",
+        "removed",
+        "version"
+      ],
+      "preferences" : {
+        "sortAscending" : true,
+        "sortKey" : "name",
+        "viewMode" : "list"
+      },
+      "pressureVaultConfigured" : false,
+      "removed" : [
+        "9f5177f4fd1826d06ccb9ebfb18b9722",
+        "8d92b4c94a0543dec5876cf681a73f7b"
+      ],
+      "version" : 1
+    },
+    "indexKey" : "e4beea893d34612cffc97d8dec07fe90a703580879cb15099f7268823cc6cd10",
+    "indexSHA256" : "53f74a5c4fcffc7d558fdcadb77760a9a6d6189358767600a01e4f0bcbd6a938",
+    "installSecret" : "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "locator" : "5c4971b1f4abf71db26b9f7f8d4f592c",
+    "masterKey" : "ab3866600c1806f8cefe62c2205ecd76cce9b9adeb86e533e2bb9cc1555d4744",
+    "parameters" : {
+      "iterations" : 4,
+      "memoryKiB" : 131072,
+      "parallelism" : 4
+    },
+    "path" : "Store",
+    "pattern" : [
+      6,
+      12,
+      8,
+      14,
+      18
+    ]
+  },
+  "strength" : [
+    {
+      "bits" : 0,
+      "directionChanges" : 0,
+      "hints" : [
+        "addMorePoints"
+      ],
+      "isComplete" : false,
+      "keyMaterial" : "",
+      "level" : "tooShort",
+      "pattern" : [
+
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 0,
+      "directionChanges" : 0,
+      "hints" : [
+        "addMorePoints"
+      ],
+      "isComplete" : false,
+      "keyMaterial" : "0001",
+      "level" : "tooShort",
+      "pattern" : [
+        0,
+        1
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 0,
+      "directionChanges" : 0,
+      "hints" : [
+        "addTurns"
+      ],
+      "isComplete" : false,
+      "keyMaterial" : "000102",
+      "level" : "tooShort",
+      "pattern" : [
+        0,
+        1,
+        2
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 0,
+      "directionChanges" : 0,
+      "hints" : [
+        "addTurns"
+      ],
+      "isComplete" : false,
+      "keyMaterial" : "01070d13",
+      "level" : "tooShort",
+      "pattern" : [
+        1,
+        7,
+        13,
+        19
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 8,
+      "directionChanges" : 1,
+      "hints" : [
+        "addMorePoints",
+        "skipDots",
+        "addTurns",
+        "avoidCornerStart"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "000106",
+      "level" : "weak",
+      "pattern" : [
+        0,
+        1,
+        6
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 10.64,
+      "directionChanges" : 1,
+      "hints" : [
+        "addMorePoints",
+        "skipDots",
+        "addTurns"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "0c0708",
+      "level" : "weak",
+      "pattern" : [
+        12,
+        7,
+        8
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 10,
+      "directionChanges" : 1,
+      "hints" : [
+        "addMorePoints",
+        "skipDots",
+        "addTurns",
+        "avoidCornerStart",
+        "crossTheLine"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "000102070c",
+      "level" : "weak",
+      "pattern" : [
+        0,
+        1,
+        2,
+        7,
+        12
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 9,
+      "directionChanges" : 1,
+      "hints" : [
+        "addMorePoints",
+        "skipDots",
+        "addTurns",
+        "avoidCornerStart"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "00060c0d",
+      "level" : "weak",
+      "pattern" : [
+        0,
+        6,
+        12,
+        13
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 16.64,
+      "directionChanges" : 3,
+      "hints" : [
+        "addMorePoints",
+        "skipDots",
+        "crossTheLine"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "060c080e12",
+      "level" : "fair",
+      "pattern" : [
+        6,
+        12,
+        8,
+        14,
+        18
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 14.099999999999998,
+      "directionChanges" : 2,
+      "hints" : [
+        "addMorePoints",
+        "addTurns",
+        "avoidCornerStart"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "00181404",
+      "level" : "weak",
+      "pattern" : [
+        0,
+        24,
+        20,
+        4
+      ],
+      "selfIntersections" : 1,
+      "valid" : true
+    },
+    {
+      "bits" : 14.599999999999998,
+      "directionChanges" : 2,
+      "hints" : [
+        "addMorePoints",
+        "addTurns",
+        "avoidCornerStart"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "00041800",
+      "level" : "weak",
+      "pattern" : [
+        0,
+        4,
+        24,
+        0
+      ],
+      "selfIntersections" : 1,
+      "valid" : true
+    },
+    {
+      "bits" : 21.04,
+      "directionChanges" : 3,
+      "hints" : [
+        "addMorePoints"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "020a160e02",
+      "level" : "good",
+      "pattern" : [
+        2,
+        10,
+        22,
+        14,
+        2
+      ],
+      "selfIntersections" : 1,
+      "valid" : true
+    },
+    {
+      "bits" : 12.76,
+      "directionChanges" : 1,
+      "hints" : [
+        "addMorePoints",
+        "addTurns",
+        "avoidCornerStart"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "00070e15",
+      "level" : "weak",
+      "pattern" : [
+        0,
+        7,
+        14,
+        21
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 19.54,
+      "directionChanges" : 3,
+      "hints" : [
+        "skipDots"
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "06070c0b0601",
+      "level" : "fair",
+      "pattern" : [
+        6,
+        7,
+        12,
+        11,
+        6,
+        1
+      ],
+      "selfIntersections" : 2,
+      "valid" : true
+    },
+    {
+      "bits" : 31.38,
+      "directionChanges" : 6,
+      "hints" : [
+
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "0018041402160a0e",
+      "level" : "strong",
+      "pattern" : [
+        0,
+        24,
+        4,
+        20,
+        2,
+        22,
+        10,
+        14
+      ],
+      "selfIntersections" : 11,
+      "valid" : true
+    },
+    {
+      "bits" : 37.14,
+      "directionChanges" : 6,
+      "hints" : [
+
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "0714030e0b170910",
+      "level" : "strong",
+      "pattern" : [
+        7,
+        20,
+        3,
+        14,
+        11,
+        23,
+        9,
+        16
+      ],
+      "selfIntersections" : 9,
+      "valid" : true
+    },
+    {
+      "bits" : 54.03999999999999,
+      "directionChanges" : 9,
+      "hints" : [
+
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "0b0217040f08150c03130a11",
+      "level" : "strong",
+      "pattern" : [
+        11,
+        2,
+        23,
+        4,
+        15,
+        8,
+        21,
+        12,
+        3,
+        19,
+        10,
+        17
+      ],
+      "selfIntersections" : 18,
+      "valid" : true
+    },
+    {
+      "bits" : 44,
+      "directionChanges" : 8,
+      "hints" : [
+
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "000102030409080706050a0b0c0d0e131211100f1415161718",
+      "level" : "strong",
+      "pattern" : [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        8,
+        7,
+        6,
+        5,
+        10,
+        11,
+        12,
+        13,
+        14,
+        19,
+        18,
+        17,
+        16,
+        15,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "selfIntersections" : 0,
+      "valid" : true
+    },
+    {
+      "bits" : 182.3600000000001,
+      "directionChanges" : 38,
+      "hints" : [
+
+      ],
+      "isComplete" : true,
+      "keyMaterial" : "0007040d02050c01080b00010a070e03060d100500060f0c030105030405061108130c09020b1207",
+      "level" : "strong",
+      "pattern" : [
+        0,
+        7,
+        4,
+        13,
+        2,
+        5,
+        12,
+        1,
+        8,
+        11,
+        0,
+        1,
+        10,
+        7,
+        14,
+        3,
+        6,
+        13,
+        16,
+        5,
+        0,
+        6,
+        15,
+        12,
+        3,
+        1,
+        5,
+        3,
+        4,
+        5,
+        6,
+        17,
+        8,
+        19,
+        12,
+        9,
+        2,
+        11,
+        18,
+        7
+      ],
+      "selfIntersections" : 228,
+      "valid" : true
+    },
+    {
+      "pattern" : [
+        0,
+        2,
+        1
+      ],
+      "rejectedAt" : 2,
+      "rejection" : "overlapsExistingSegment",
+      "valid" : false
+    },
+    {
+      "pattern" : [
+        3,
+        3
+      ],
+      "rejectedAt" : 1,
+      "rejection" : "repeatsLastPoint",
+      "valid" : false
+    },
+    {
+      "pattern" : [
+        0,
+        1,
+        25
+      ],
+      "rejectedAt" : 2,
+      "rejection" : "outOfBounds",
+      "valid" : false
+    },
+    {
+      "pattern" : [
+        0,
+        2,
+        7,
+        6,
+        1,
+        3
+      ],
+      "rejectedAt" : 5,
+      "rejection" : "overlapsExistingSegment",
+      "valid" : false
+    },
+    {
+      "pattern" : [
+        0,
+        7,
+        4,
+        13,
+        2,
+        5,
+        12,
+        1,
+        8,
+        11,
+        0,
+        1,
+        10,
+        7,
+        14,
+        3,
+        6,
+        13,
+        16,
+        5,
+        0,
+        6,
+        15,
+        12,
+        3,
+        1,
+        5,
+        3,
+        4,
+        5,
+        6,
+        17,
+        8,
+        19,
+        12,
+        9,
+        2,
+        11,
+        18,
+        7,
+        12
+      ],
+      "rejectedAt" : 40,
+      "rejection" : "tooLong",
+      "valid" : false
+    }
+  ],
+  "transfer" : {
+    "chunks" : 2,
+    "code" : "hidemine-transfer:1:lfsXciiqb9OL0miCBSUVduRN26FJSH26osQ7Dq7dKQw",
+    "contentEnd" : 1087209,
+    "fileKey" : "c69f0defbbfbd576ced97702a6e6ad5448568d26c348be72de6abf1a98ec31d5",
+    "headerSize" : 91,
+    "invitationPrivateKey" : "e9b85b6f8dbe252491c0d0c012883012b69014408921a1810320ef71b749b2f7",
+    "invitationPublicKey" : "95fb177228aa6fd38bd2688205251576e44ddba149487dbaa2c43b0eaedd290c",
+    "items" : [
+      {
+        "createdAt" : 818212824.376938,
+        "id" : "4f78b93c0bf00774df30ac54041d19ef",
+        "isFolder" : true,
+        "length" : 0,
+        "modifiedAt" : 818212824.376938,
+        "name" : "Documents",
+        "offset" : 0
+      },
+      {
+        "createdAt" : 818212824.379265,
+        "id" : "271e17bdf66415414353bbda02818ae2",
+        "isFolder" : true,
+        "length" : 0,
+        "modifiedAt" : 818212824.379265,
+        "name" : "Фото",
+        "offset" : 0
+      },
+      {
+        "createdAt" : 725857445.125,
+        "id" : "e39e533e94a5aab78e9181ec95c9b822",
+        "isFolder" : false,
+        "length" : 166,
+        "modifiedAt" : 818212824.96051,
+        "name" : "Заметки 日本語 📝.md",
+        "offset" : 0,
+        "sha256" : "71ed250e46301558e4e92cc2e15641ca330f10582bf1491af006c9ba17467e11",
+        "thumbLength" : 11125,
+        "thumbOffset" : 1048763,
+        "thumbSHA256" : "11f1d94639363264560ce1b3b2a78377ddd9da0c138141c93afa0a52fda0c0a2"
+      },
+      {
+        "createdAt" : 818212824.377492,
+        "id" : "cc297773ad76b69a90c01112a81704c8",
+        "isFolder" : true,
+        "length" : 0,
+        "modifiedAt" : 818212824.377492,
+        "name" : "Scans",
+        "offset" : 166,
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef"
+      },
+      {
+        "createdAt" : 818212824.378348,
+        "id" : "c0c5f8b01fed0ef11256a0345de5f9f6",
+        "isFolder" : true,
+        "length" : 0,
+        "modifiedAt" : 818212824.378348,
+        "name" : "Архив (old)",
+        "offset" : 166,
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef"
+      },
+      {
+        "createdAt" : 725760000,
+        "id" : "0ca476abffdb14a00ed0c01bc3a0536e",
+        "isFolder" : false,
+        "length" : 1000000,
+        "modifiedAt" : 725760000,
+        "name" : "data.bin",
+        "offset" : 166,
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef",
+        "sha256" : "2c030d49ec131bfbbb446ad21e7a2f12cdb4f2f4f3fda3ac709dd2e68a4646c7"
+      },
+      {
+        "createdAt" : 818212824.962206,
+        "id" : "94a05c69bb9abe09d1eac114371cfd56",
+        "isFolder" : false,
+        "length" : 0,
+        "modifiedAt" : 818212824.962206,
+        "name" : "empty.txt",
+        "offset" : 1000166,
+        "parentID" : "4f78b93c0bf00774df30ac54041d19ef",
+        "sha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "createdAt" : 818212824.379714,
+        "id" : "8cfbcc4ddbcfccc90d020d96d4b2ee4a",
+        "isFolder" : true,
+        "length" : 0,
+        "modifiedAt" : 818212824.379714,
+        "name" : "🎉 Party",
+        "offset" : 1000166,
+        "parentID" : "271e17bdf66415414353bbda02818ae2"
+      },
+      {
+        "createdAt" : 736260000,
+        "id" : "56b1faf66a74bda26bf7469bc43d7bd1",
+        "isFolder" : false,
+        "length" : 14438,
+        "modifiedAt" : 736260000,
+        "name" : "IMG_0001 2.jpg",
+        "offset" : 1000166,
+        "parentID" : "271e17bdf66415414353bbda02818ae2",
+        "pixelHeight" : 640,
+        "pixelWidth" : 480,
+        "sha256" : "32eed117b9ac5ff3dd3c89f4fdcfc8e93319c8f94c9f3e5b60250b087ec8b3bb",
+        "thumbLength" : 5699,
+        "thumbOffset" : 1059888,
+        "thumbSHA256" : "9e679d9efd542a6c0296b0f0e698902a1c47aa639c94b76f87e50c1d05a8fd84"
+      },
+      {
+        "createdAt" : 736259696.25,
+        "id" : "4aae252bc897f5920d55090ff1e42a66",
+        "isFolder" : false,
+        "length" : 13763,
+        "modifiedAt" : 736259700,
+        "name" : "IMG_0001.jpg",
+        "offset" : 1014604,
+        "parentID" : "271e17bdf66415414353bbda02818ae2",
+        "pixelHeight" : 480,
+        "pixelWidth" : 640,
+        "sha256" : "553f19f4696abe241faa648ba77f6d9f7d6517bf5a14db9708d0fff95c909722",
+        "thumbLength" : 6321,
+        "thumbOffset" : 1065587,
+        "thumbSHA256" : "d8db08eb91869d84b6559c9fbad9fc0b68e376f0d8d9d41ecafb6fa7d4a61e42"
+      },
+      {
+        "createdAt" : 818212824.377917,
+        "id" : "b8f0cc17cb1b997752b6637f2ae91354",
+        "isFolder" : true,
+        "length" : 0,
+        "modifiedAt" : 818212824.377917,
+        "name" : "2024",
+        "offset" : 1028367,
+        "parentID" : "cc297773ad76b69a90c01112a81704c8"
+      },
+      {
+        "createdAt" : 740169000.5,
+        "duration" : 1.5,
+        "id" : "503bfaad1dd8b411d5223f9960e272f5",
+        "isFolder" : false,
+        "length" : 16559,
+        "modifiedAt" : 740169060,
+        "name" : "День рождения 🎂.mov",
+        "offset" : 1028367,
+        "parentID" : "8cfbcc4ddbcfccc90d020d96d4b2ee4a",
+        "pixelHeight" : 240,
+        "pixelWidth" : 320,
+        "sha256" : "09971e7d419caffdcb78037f6df027208ae41276743fd3eef9e887fa5703bf19",
+        "thumbLength" : 5770,
+        "thumbOffset" : 1071908,
+        "thumbSHA256" : "7543f134a8293eb4ebc5ea3c2e74b2f36f852cf7a61817ce9fe219ea09434ac0"
+      },
+      {
+        "createdAt" : 722163600,
+        "id" : "fe9b49021ef912c59f6039001a935393",
+        "isFolder" : false,
+        "length" : 3837,
+        "modifiedAt" : 722163600,
+        "name" : "Паспорт 🛂.pdf",
+        "offset" : 1044926,
+        "parentID" : "b8f0cc17cb1b997752b6637f2ae91354",
+        "pixelHeight" : 792,
+        "pixelWidth" : 612,
+        "sha256" : "848ea91f5b8a2cdf0ce79657db2e5bf8bac20e5e59fae3eb797156ffa4e1b11e",
+        "thumbLength" : 9531,
+        "thumbOffset" : 1077678,
+        "thumbSHA256" : "8452f03b3f596d810ae36c84b3e1b0c787af605b2b0fe6c0345ed6f044bbe32d"
+      }
+    ],
+    "magic" : "HMTRANSFER",
+    "manifestJSON" : "{\"name\":\"Путешествия ✈️ Travel\",\"items\":[{\"modifiedAt\":818212824.376938,\"offset\":0,\"id\":\"4f78b93c0bf00774df30ac54041d19ef\",\"createdAt\":818212824.376938,\"isFolder\":true,\"length\":0,\"name\":\"Documents\"},{\"modifiedAt\":818212824.379265,\"offset\":0,\"id\":\"271e17bdf66415414353bbda02818ae2\",\"createdAt\":818212824.379265,\"isFolder\":true,\"length\":0,\"name\":\"Фото\"},{\"modifiedAt\":818212824.96051,\"offset\":0,\"id\":\"e39e533e94a5aab78e9181ec95c9b822\",\"createdAt\":725857445.125,\"thumbLength\":11125,\"isFolder\":false,\"thumbOffset\":1048763,\"length\":166,\"name\":\"Заметки 日本語 📝.md\"},{\"modifiedAt\":818212824.377492,\"parentID\":\"4f78b93c0bf00774df30ac54041d19ef\",\"id\":\"cc297773ad76b69a90c01112a81704c8\",\"offset\":166,\"createdAt\":818212824.377492,\"isFolder\":true,\"length\":0,\"name\":\"Scans\"},{\"modifiedAt\":818212824.378348,\"parentID\":\"4f78b93c0bf00774df30ac54041d19ef\",\"id\":\"c0c5f8b01fed0ef11256a0345de5f9f6\",\"offset\":166,\"createdAt\":818212824.378348,\"isFolder\":true,\"length\":0,\"name\":\"Архив (old)\"},{\"modifiedAt\":725760000,\"parentID\":\"4f78b93c0bf00774df30ac54041d19ef\",\"id\":\"0ca476abffdb14a00ed0c01bc3a0536e\",\"offset\":166,\"createdAt\":725760000,\"isFolder\":false,\"length\":1000000,\"name\":\"data.bin\"},{\"modifiedAt\":818212824.962206,\"parentID\":\"4f78b93c0bf00774df30ac54041d19ef\",\"id\":\"94a05c69bb9abe09d1eac114371cfd56\",\"offset\":1000166,\"createdAt\":818212824.962206,\"isFolder\":false,\"length\":0,\"name\":\"empty.txt\"},{\"modifiedAt\":818212824.379714,\"parentID\":\"271e17bdf66415414353bbda02818ae2\",\"id\":\"8cfbcc4ddbcfccc90d020d96d4b2ee4a\",\"offset\":1000166,\"createdAt\":818212824.379714,\"isFolder\":true,\"length\":0,\"name\":\"🎉 Party\"},{\"modifiedAt\":736260000,\"pixelHeight\":640,\"pixelWidth\":480,\"parentID\":\"271e17bdf66415414353bbda02818ae2\",\"id\":\"56b1faf66a74bda26bf7469bc43d7bd1\",\"offset\":1000166,\"createdAt\":736260000,\"thumbLength\":5699,\"isFolder\":false,\"thumbOffset\":1059888,\"length\":14438,\"name\":\"IMG_0001 2.jpg\"},{\"modifiedAt\":736259700,\"pixelHeight\":480,\"pixelWidth\":640,\"parentID\":\"271e17bdf66415414353bbda02818ae2\",\"id\":\"4aae252bc897f5920d55090ff1e42a66\",\"offset\":1014604,\"createdAt\":736259696.25,\"thumbLength\":6321,\"isFolder\":false,\"thumbOffset\":1065587,\"length\":13763,\"name\":\"IMG_0001.jpg\"},{\"modifiedAt\":818212824.377917,\"parentID\":\"cc297773ad76b69a90c01112a81704c8\",\"id\":\"b8f0cc17cb1b997752b6637f2ae91354\",\"offset\":1028367,\"createdAt\":818212824.377917,\"isFolder\":true,\"length\":0,\"name\":\"2024\"},{\"duration\":1.5,\"pixelHeight\":240,\"offset\":1028367,\"isFolder\":false,\"modifiedAt\":740169060,\"name\":\"День рождения 🎂.mov\",\"thumbOffset\":1071908,\"pixelWidth\":320,\"parentID\":\"8cfbcc4ddbcfccc90d020d96d4b2ee4a\",\"id\":\"503bfaad1dd8b411d5223f9960e272f5\",\"createdAt\":740169000.5,\"thumbLength\":5770,\"length\":16559},{\"modifiedAt\":722163600,\"pixelHeight\":792,\"pixelWidth\":612,\"parentID\":\"b8f0cc17cb1b997752b6637f2ae91354\",\"id\":\"fe9b49021ef912c59f6039001a935393\",\"offset\":1044926,\"createdAt\":722163600,\"thumbLength\":9531,\"isFolder\":false,\"thumbOffset\":1077678,\"length\":3837,\"name\":\"Паспорт 🛂.pdf\"}]}",
+    "manifestLength" : 3008,
+    "manifestSHA256" : "4c116e58f9f1a67268e1d7a1f607f31469d39d26e0521c47a43c5f86a9c43081",
+    "name" : "Путешествия ✈️ Travel",
+    "parameters" : {
+      "iterations" : 4,
+      "memoryKiB" : 131072,
+      "parallelism" : 4
+    },
+    "path" : "transfer.hidemine",
+    "pattern" : [
+      6,
+      12,
+      8,
+      14,
+      18
+    ],
+    "patternKey" : "1cae9639a63614f9e063a9b5c4da2865164040319c0a9fee28d9816ae210409b",
+    "plainSize" : 1090225,
+    "receiverPublicKey" : "95fb177228aa6fd38bd2688205251576e44ddba149487dbaa2c43b0eaedd290c",
+    "salt" : "f910251aac73d889a16a3bbf77e05268",
+    "senderPublicKey" : "e4be33de3ba92a743c0eaecb80d28059368344f97ef8658e57ccf86cdd656373",
+    "sharedSecret" : "d4f8fcdef1d40fe6154dd326c22eb00ad70f88e3ed294e950226ddda56124862",
+    "version" : 1
+  }
+}
